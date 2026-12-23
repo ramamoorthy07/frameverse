@@ -17,7 +17,7 @@ export const site = {
     whatsappNumber,
   },
   social: {
-    instagram: process.env.NEXT_PUBLIC_INSTAGRAM_URL || "https://www.instagram.com/",
+    instagram: process.env.NEXT_PUBLIC_INSTAGRAM_URL || "https://www.instagram.com/vizha_studio",
   },
 } as const;
 
