@@ -57,7 +57,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-IN" className={`${cormorant.variable} ${inter.variable} antialiased`}>
+    <html lang="en-IN" suppressHydrationWarning className={`${cormorant.variable} ${inter.variable} antialiased`}>
       <body className="flex min-h-svh flex-col">
         <a
           href="#main"
